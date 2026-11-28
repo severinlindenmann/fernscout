@@ -5273,5 +5273,8 @@
   "meAccount.changePhoneTitle": "Deine Handynummer ändern",
   "meAccount.changePhoneBody": "Wir schicken einen Code an die neue Nummer. Sobald du ihn eingibst, ersetzt sie die alte in allen Reisetagebüchern, und Anmeldungen mit der alten Nummer enden.",
   "meAccount.changePhoneByEmail": "Um deine Nummer zu ändern, melde dich mit deiner E-Mail an.",
-  "landing.app.signInNote": "Auch wenn dir jemand ein Reisetagebuch geteilt hat."
+  "landing.app.signInNote": "Auch wenn dir jemand ein Reisetagebuch geteilt hat.",
+  "signupPage.betaTitle": "Fernscout ist in der Beta-Phase",
+  "signupPage.betaBody": "Neue Reisetagebücher gibt es im Moment nur auf Einladung.",
+  "signupPage.betaContact": "Mehr Infos gibt es unter"
 }

@@ -921,6 +921,24 @@ export default function SignupWizard({
         </p>
       )}
 
+      {step === "email" && inviteOnly && (
+        // B-3016: say up front that new journals are by invitation, before a visitor types an address.
+        <div role="note" className="mb-4 rounded-2xl border border-line-quiet bg-surface-raised p-4">
+          <p className="text-base font-semibold text-ink-strong">{t("signupPage.betaTitle")}</p>
+          <p className="mt-1 text-sm leading-6 text-ink-body">
+            {t("signupPage.betaBody")}
+            {contactEmail && (
+              <>
+                {" "}
+                {t("signupPage.betaContact")}{" "}
+                <a href={`mailto:${contactEmail}`} className="underline underline-offset-4">
+                  {contactEmail}
+                </a>
+              </>
+            )}
+          </p>
+        </div>
+      )}
       {step === "email" && (
         <form onSubmit={requestCode}>
           <div className={field}>
