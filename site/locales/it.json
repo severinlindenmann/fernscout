@@ -5277,5 +5277,8 @@
   "meAccount.changePhoneTitle": "Cambia il tuo numero di cellulare",
   "meAccount.changePhoneBody": "Mandiamo un codice al nuovo numero. Una volta inserito, sostituisce il vecchio in ogni diario, e gli accessi con il vecchio numero terminano.",
   "meAccount.changePhoneByEmail": "Per cambiare il numero, accedi con la tua e-mail.",
-  "landing.app.signInNote": "Anche se qualcuno ha condiviso un diario con te."
+  "landing.app.signInNote": "Anche se qualcuno ha condiviso un diario con te.",
+  "signupPage.betaTitle": "Fernscout è in fase beta",
+  "signupPage.betaBody": "Per ora i nuovi diari si creano solo su invito.",
+  "signupPage.betaContact": "Per maggiori informazioni, scrivi a"
 }

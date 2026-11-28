@@ -5277,5 +5277,8 @@
   "meAccount.changePhoneTitle": "Changer ton numéro de mobile",
   "meAccount.changePhoneBody": "On envoie un code au nouveau numéro. Une fois saisi, il remplace l’ancien dans tous les journaux, et les connexions avec l’ancien numéro prennent fin.",
   "meAccount.changePhoneByEmail": "Pour changer ton numéro, connecte-toi avec ton e-mail.",
-  "landing.app.signInNote": "Aussi si quelqu’un a partagé un journal avec toi."
+  "landing.app.signInNote": "Aussi si quelqu’un a partagé un journal avec toi.",
+  "signupPage.betaTitle": "Fernscout est en version bêta",
+  "signupPage.betaBody": "Pour l'instant, les nouveaux journaux se créent uniquement sur invitation.",
+  "signupPage.betaContact": "Pour en savoir plus, écrivez à"
 }
